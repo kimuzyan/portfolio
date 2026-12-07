@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KIM JIAN</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.css">
+  <link rel="stylesheet" href="./css/portfolio.css">
+</head>
+
+<body>
+  <header class="header">
+    <a href="#hero" class="logo"><img src="./portfolio-img/logo.jpg" width="80" alt="KIM JIAN 로고"></a>
+
+    <button type="button" class="hamburger" id="hamburger-btn">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="gnb">
+      <div class="menu">
+        <div><a href="#about">ABOUT</a></div>
+        <div><a href="#skills">SKILLS</a></div>
+        <div class="projects">
+          <a href="#projects" class="toggle">PROJECTS</a>
+          <div class="sub">
+            <div><a href="#projects">AI · BACKEND</a></div>
+            <div><a href="#projects">DESIGN THINKING</a></div>
+            <div><a href="#projects">UI/UX DESIGN</a></div>
+            <div><a href="#projects">UX RESEARCH</a></div>
+          </div>
+        </div>
+        <div><a href="#contact" class="nav-contact"><span></span>GET IN TOUCH</a></div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-top">
+        <div class="hero-profile">
+          <div class="profile"></div>
+          <div class="profile-text">
+            <p class="name">KIM JIAN</p>
+            <h3>SUNGSHIN W. UNIV</h3>
+            <p>Department of Service and Design Engineering</p>
+            <h2>차가운 데이터에 따뜻한 감성을 더하다</h2>
+          </div>
+        </div>
+      </div>
+
+      <div class="ability">
+        <p class="ability-text">"Areas of focus"</p>
+        <div class="ability-box">
+          <div class="ability-list">
+            <div class="ability-item" data-img="ability-backend"><a href="#projects" class="ability-btn">AI · BACKEND</a></div>
+            <div class="ability-item" data-img="ability-service"><a href="#projects" class="ability-btn">DESIGN THINKING</a></div>
+            <div class="ability-item" data-img="ability-uxui"><a href="#projects" class="ability-btn">UX/UI DESIGN</a></div>
+            <div class="ability-item" data-img="ability-research"><a href="#projects" class="ability-btn">UX RESEARCH</a></div>
+          </div>
+          <div class="ability-img">
+            <div id="ability-backend"></div>
+            <div id="ability-service"></div>
+            <div id="ability-uxui"></div>
+            <div id="ability-research"></div>
+          </div>
+        </div>
+        <div class="star">✳</div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <h2>About</h2>
+      <div class="about-box">
+        <div class="about-text">
+          <h3>안녕하세요, 김지안입니다.</h3>
+          <p>성신여자대학교에서 서비스 디자인 공학을 전공하며 사용자 중심의 지능형 인터페이스를 구현합니다.</p>
+          <div class="keywords">
+            <div><b>Form</b><span>화면 구조와 인터랙션 흐름을 그려냅니다.</span></div>
+            <div><b>Function</b><span>웹 구현과 백엔드를 연결해 실제로 작동하게 만듭니다.</span></div>
+            <div><b>Feeling</b><span>사용자의 맥락을 담아 따뜻한 경험을 남깁니다.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <h2>Skills</h2>
+
+      <div class="tabs">
+        <button type="button" class="tab-btn active" data-tab="tab-web">Web</button>
+        <button type="button" class="tab-btn" data-tab="tab-lang">Language</button>
+        <button type="button" class="tab-btn" data-tab="tab-design">Design</button>
+        <button type="button" class="tab-btn" data-tab="tab-tool">Tools</button>
+      </div>
+
+      <div class="panel active" id="tab-web">
+        <div class="cards">
+          <div class="card">
+            <h3>HTML</h3>
+            <p>시맨틱 마크업 구조 설계</p>
+          </div>
+          <div class="card">
+            <h3>CSS</h3>
+            <p>Flex · 반응형 레이아웃 스타일링</p>
+          </div>
+          <div class="card">
+            <h3>JavaScript</h3>
+            <p>DOM 제어 및 이벤트 인터랙션</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" id="tab-lang">
+        <div class="cards">
+          <div class="card">
+            <h3>Python</h3>
+            <p>데이터 분석 및 프로그래밍 구현</p>
+          </div>
+          <div class="card">
+            <h3>C++</h3>
+            <p>알고리즘 및 객체지향 프로그래밍</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" id="tab-design">
+        <div class="cards">
+          <div class="card">
+            <h3>Figma</h3>
+            <p>UI/UX 화면 설계 및 프로토타이핑</p>
+          </div>
+          <div class="card">
+            <h3>Adobe</h3>
+            <p>그래픽 디자인 및 이미지 편집</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" id="tab-tool">
+        <div class="cards">
+          <div class="card">
+            <h3>GitHub</h3>
+            <p>코드 버전 관리 및 웹 페이지 배포</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <h2>Projects</h2>
+      <p class="section-text">슬라이드를 클릭하면 상세 설명이 열립니다.</p>
+
+      <div class="project-box">
+        <div class="slider project-slider">
+          <article class="project-slide" data-title="AI 화장품 성분 분석 서비스"
+            data-text="사용자의 일상 속 화장품 부작용 위험을 어떻게 직관적으로 예방할 수 있는가라는 본질적인 목표<br>[OCR 기능/LLM-API연동] 제품 간의 화장품 성분을 분석하고 학술적 근거에 기반하여 신뢰도 매칭 및 시너지 조합 추천하는 서비스의 백엔드를 개발하였습니다."
+            data-video="./portfolio-img/final.mp4" data-type="video">
+            <div class="slide-media">
+              <video src="./portfolio-img/final.mp4" autoplay muted loop></video>
+            </div>
+            <div class="slide-text">
+              <span class="tag">AI · Backend</span>
+              <h3>AI 화장품 성분 분석 서비스</h3>
+              <p>Gemini API로 성분표를 분석해 피부 타입별 적합도를 알려 주는 서비스</p>
+            </div>
+          </article>
+
+          <article class="project-slide" data-title="자기소개서"
+            data-text="나의 인생을 더블 다이아몬드 프로세스를 통한 분석으로 일상 속 문제를 발견하고 해결하는 능력을 고양하였습니다."
+            data-img="modal-img-2">
+            <div class="slide-media slide-media-1"></div>
+            <div class="slide-text">
+              <span class="tag">DESIGN THINKING</span>
+              <h3>자기소개서</h3>
+              <p>서비스 디자인적 사고로 나의 인생 속 경험 찾기</p>
+            </div>
+          </article>
+
+          <article class="project-slide" data-title="팀플레이 시간 관리 서비스"
+            data-text="팀플레이 작업물의 시간 지연 문제를 오늘의 핵심 주제를 정하고 토론하며 각자의 업무를 할당하는 4단계 프로세스로 풀어낸 COACH 앱 프로토타입을 제작했습니다."
+            data-img="modal-img-3">
+            <div class="slide-media slide-media-2"></div>
+            <div class="slide-text">
+              <span class="tag">UI/UX Design</span>
+              <h3>팀플레이 분할 업무 서비스</h3>
+              <p>인터뷰 데이터 패턴 구조화 및 핵심 이슈 집중 타이머를 제공하는 팀 협업 일정 관리 서비스</p>
+            </div>
+          </article>
+
+          <article class="project-slide" data-title="팝업스토어 고객 여정지도"
+            data-text="사용자가 팝업스토어에 방문하였을 때 경험할 불편과 편의를 단계별로 분석하여 구성한 고객 여정지도입니다. 사용자의 하루를 시간 단위로 분석하여 GAIN/PAIN POINT를 정리하고, 사용자가 팝업스토어에서 더 좋은 경험을 할 수 있도록 INSIGHT를 제시하여 문제를 해결하고자 했습니다."
+            data-img="modal-img-4">
+            <div class="slide-media slide-media-3"></div>
+            <div class="slide-text">
+              <span class="tag">UX Research</span>
+              <h3>고객 여정지도</h3>
+              <p>사용자가 팝업스토어에 방문하였을 때 경험할 불편과 편의를 단계별로 분석하여 구성한 고객 여정지도</p>
+            </div>
+          </article>
+        </div>
+        <div id="slider-prev"></div>
+        <div id="slider-next"></div>
+        <div id="slider-pager"></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-text">
+        <h2>Let's build together</h2>
+        <p>새로운 아이디어를 현실로 옮겨봅시다.</p>
+        <a href="mailto:20261996@sungshin.ac.kr" class="contact-btn">GET IN TOUCH <span>→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div>
+        <p class="footer-logo">KIM JIAN</p>
+        <a href="mailto:20261996@sungshin.ac.kr" class="footer-btn">GET IN TOUCH</a>
+        <div class="footer-links">
+          <a href="https://github.com/kimuzyan" target="_blank">GITHUB</a>
+          <a href="#projects">PROJECTS</a>
+          <a href="tel:010-3201-9999">PHONENUM</a>
+        </div>
+      </div>
+      <div class="footer-right">
+        <p>Based in Seoul, South Korea</p>
+        <p>Service &amp; Design Engineering</p>
+        <a href="mailto:20261996@sungshin.ac.kr">20261996@sungshin.ac.kr</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 20261996 KIM JIAN</span>
+    </div>
+  </footer>
+
+  <a href="#" id="top-btn">↑</a>
+
+  <div class="overlay" id="modal">
+    <div class="modal-box">
+      <button type="button" class="close">✕</button>
+      <div class="m-media">
+        <div id="m-img">
+          <div class="modal-img" id="modal-img-2"></div>
+          <div class="modal-img" id="modal-img-3"></div>
+          <div class="modal-img" id="modal-img-4"></div>
+        </div>
+        <video id="m-video" controls autoplay muted loop></video>
+      </div>
+      <h2 id="m-title"></h2>
+      <p id="m-desc"></p>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.js"></script>
+  <script src="./js/portfolio.js"></script>
+</body>
+
+</html>
